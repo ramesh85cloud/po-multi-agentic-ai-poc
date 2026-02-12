@@ -1,0 +1,23 @@
+[project]
+name = "langgraph-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-search-documents>=11.5.3",
+    "fastapi>=0.116.1",
+    "ipython>=9.4.0",
+    "langchain>=0.3.27",
+    "langchain-azure-ai>=0.1.4",
+    "langfuse>=3.3.4",
+    "langgraph>=0.6.6",
+    "pyodbc>=5.2.0",
+    "python-dotenv>=1.1.1",
+    "reportlab>=4.4.3",
+    "vector>=1.6.3",
+    "uvicorn>=0.24.0",
+    "azure.storage.blob>=12.14.1",
+    "azure-identity>=1.13.0",
+    "langchain-mcp-adapters>=0.1.10",
+]

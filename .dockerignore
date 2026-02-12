@@ -1,0 +1,47 @@
+# Ignore Git metadata
+.git
+.gitignore
+
+# Python cache / virtualenv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+.venv/
+.env
+
+# Editor / OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test / coverage artifacts
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Node / frontend stuff
+node_modules/
+npm-debug.log
+yarn-error.log
+ui/.pytest_cache
+ui/node_modules
+ui/build
+ui/dist
+
+# Build outputs
+*.egg-info
+.eggs
+dist/
+build/
+*.whl
+
+# Generated files (PDFs, temp outputs, etc.)
+agents/generated_pos/
+*.pdf
+*.txt
+*.tmp

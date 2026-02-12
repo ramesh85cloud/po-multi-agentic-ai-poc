@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langchain
+langgraph
+sqlalchemy
+requests
+python-dotenv
+azure-storage-blob
+azure-core
+azure-identity
+openai
+pydantic
+pdfplumber
+pikepdf
+lxml
+reportlab
